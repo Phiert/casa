@@ -1,21 +1,38 @@
-# Next.js template
+# Casas — API Client
 
-This is a Next.js template with shadcn/ui.
+CRUD de casas feito com **Next.js**, **React**, **Tailwind CSS** e **shadcn/ui**, consumindo uma API do [mockapi.io](https://mockapi.io/).
 
-## Adding components
+**Produção:** https://casas-flax.vercel.app
 
-To add components to your app, run the following command:
+## Funcionalidades
+
+- **Listar** as casas cadastradas (`/casas`)
+- **Cadastrar** uma casa (endereço e número)
+- **Alterar** uma casa (botão Editar preenche o formulário)
+- **Excluir** uma casa (com confirmação)
+- Menu de navegação entre Início e Casas
+
+## API
+
+Recurso `casas` no mockapi.io, com os campos:
+
+| Campo      | Tipo   |
+|------------|--------|
+| `id`       | string |
+| `endereco` | string |
+| `numero`   | string |
+
+Endpoint: `https://6b077ff958419b87a43846f2.mockapi.io/casas`
+
+## Como rodar
 
 ```bash
-npx shadcn@latest add button
+npm install
+npm run dev
 ```
 
-This will place the ui components in the `components` directory.
+Abra http://localhost:3000.
 
-## Using components
+## Tecnologias
 
-To use the components in your app, import them as follows:
-
-```tsx
-import { Button } from "@/components/ui/button";
-```
+Next.js · React · Tailwind CSS · shadcn/ui · TypeScript
