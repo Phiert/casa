@@ -2,7 +2,7 @@
 
 CRUD de casas feito com **Next.js**, **React**, **Tailwind CSS** e **shadcn/ui**, consumindo uma API do [mockapi.io](https://mockapi.io/).
 
-**Produção:** https://casas-flax.vercel.app
+**Produção:** https://casa-crud.vercel.app
 
 ## Funcionalidades
 
