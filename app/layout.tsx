@@ -1,6 +1,6 @@
 import { Geist, Geist_Mono } from "next/font/google"
 
-import Link from "next/link"
+import { Menu } from "@/components/menu"
 
 import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
@@ -26,10 +26,7 @@ export default function RootLayout({
     >
       <body>
         <ThemeProvider>
-          <nav className="flex gap-6 border-b px-8 py-4 font-medium">
-            <Link href="/">Início</Link>
-            <Link href="/casa">Casas</Link>
-          </nav>
+          <Menu />
           {children}
         </ThemeProvider>
       </body>
