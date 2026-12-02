@@ -6,7 +6,7 @@ CRUD de casas feito com **Next.js**, **React**, **Tailwind CSS** e **shadcn/ui**
 
 ## Funcionalidades
 
-- **Listar** as casas cadastradas (`/casas`)
+- **Listar** as casas cadastradas (`/casa`)
 - **Cadastrar** uma casa (endereço e número)
 - **Alterar** uma casa (botão Editar preenche o formulário)
 - **Excluir** uma casa (com confirmação)
@@ -14,7 +14,7 @@ CRUD de casas feito com **Next.js**, **React**, **Tailwind CSS** e **shadcn/ui**
 
 ## API
 
-Recurso `casas` no mockapi.io, com os campos:
+Recurso `casa` no mockapi.io, com os campos:
 
 | Campo      | Tipo   |
 |------------|--------|
@@ -22,7 +22,7 @@ Recurso `casas` no mockapi.io, com os campos:
 | `endereco` | string |
 | `numero`   | string |
 
-Endpoint: `https://6b077ff958419b87a43846f2.mockapi.io/casas`
+Endpoint: `https://6b077ff958419b87a43846f2.mockapi.io/casa`
 
 ## Como rodar
 

@@ -3,8 +3,8 @@
 import { useEffect, useState } from "react"
 import { Button } from "@/components/ui/button"
 
-// API do mockapi (projeto api-frontend, recurso casas)
-const url = "https://6b077ff958419b87a43846f2.mockapi.io/casas"
+// API do mockapi (projeto api-frontend, recurso casa)
+const url = "https://6b077ff958419b87a43846f2.mockapi.io/casa"
 
 type Casa = {
   id: string

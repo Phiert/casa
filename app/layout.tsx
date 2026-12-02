@@ -28,7 +28,7 @@ export default function RootLayout({
         <ThemeProvider>
           <nav className="flex gap-6 border-b px-8 py-4 font-medium">
             <Link href="/">Início</Link>
-            <Link href="/casas">Casas</Link>
+            <Link href="/casa">Casas</Link>
           </nav>
           {children}
         </ThemeProvider>
